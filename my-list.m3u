@@ -68,8 +68,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e9
 #EXTINF:-1 tvg-id="MBC5.ae@SD" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="MBC",MBC 5 
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 
-#EXTINF:-1 tvg-id="MBC.Action" tvg-logo="https://up6.cc/2025/06/174931494047511.jpg" group-title="movies ",MBC Action
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_action/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="MBCAction.ae@SD" tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="Entertainment",MBC Action 
+http://185.9.2.18/chid_378/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC.Max@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kogNg3jz871qCXhlpvwzWKkeNPfT9LsujUDw95gDECJhs=s900-c-k-c0x00ffffff-no-rj" group-title="movies ",MBC Max
 http://185.9.2.18/chid_379/index.m3u8
