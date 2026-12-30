@@ -2,6 +2,8 @@
 #EXTINF:-1 tvg-id="2M Monde.maroc" tvg-logo="https://i.imgur.com/MvpntzA.png " group-title="maroc",2M Monde 
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 
+#EXTINF:-1 tvg-id="Zee Alwan.eg@SD" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/4/48/Zee_Alwan_2012.png/revision/latest/scale-to-width-down/1200?cb=20241010054850" group-title="Movies",Zee Alwan
+https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="MixHollywood.eg@SD" tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="Movies",Mix Hollywood 
