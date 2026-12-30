@@ -1405,7 +1405,26 @@ https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ZarinTV.us@SD" tvg-logo="https://www.lyngsat.com/logo/tv/zz/zarin_tv.png" group-title="General",Zarin TV
 https://fl1002.bozztv.com/gf-zarintv/index.m3u8
 
-
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS NEWS" tvg-logo="https://cne-eg.com/uploads/logos/2021114628522.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",beIN SPORTS NEWS
+http://super8k6227.shop:80/live/2974228635/3615666813/1096111.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 1 4K" tvg-logo="https://cne-eg.com/uploads/logos/2021122455375.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 1 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096112.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 2 4K" tvg-logo="https://cne-eg.com/uploads/logos/2021122430516.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 2 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096113.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 3 4K" tvg-logo="https://cne-eg.com/uploads/logos/2021122413188.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 3 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096114.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 4 4K" tvg-logo="https://cne-eg.com/uploads/logos/2021122354391.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 4 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096115.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 5 4K" tvg-logo="https://cne-eg.com/uploads/logos/2021122336578.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 5 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096116.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 6 4K" tvg-logo="https://cne-eg.com/uploads/logos/2021122318750.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 6 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096117.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 7 4K" tvg-logo="https://cne-eg.com/uploads/logos/2021122223140.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 7 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096118.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 8 4K" tvg-logo="https://cne-eg.com/uploads/logos/2023443525430.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 8 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096119.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 9 4K" tvg-logo="https://cne-eg.com/uploads/logos/2023444114572.png" group-title="AR | BEIN SPORT 4K (WNS) ➤ بين سبورت",BEIN SPORT 9 4K
+http://super8k6227.shop:80/live/2974228635/3615666813/1096120.m3u8
 
 
 
