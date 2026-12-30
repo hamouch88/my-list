@@ -15,7 +15,7 @@ https://ml-pull-hwc.myco.io/MixBelAraby/hls/MixBelAraby_H264-480p.m3u8?pkg_media
 
 
 #EXTINF:-1 tvg-id="MoviesAction.sa@SD" tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="Movies",Movies Action 
-https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+http://185.9.2.18/chid_378/index.m3u8
 
 
 #EXTINF:-1 tvg-id="MoviesThriller.sa@SD" tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="Movies",Movies Thriller 
@@ -31,7 +31,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC2.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/MBC2_Logo.png" group-title="movies ",MBC 2
-http://edge02.cdn.omxx.net/live/ar/sa/xx/mbc2/tracks-v1a1/mono.ts.m3u8
+http://185.9.2.18/chid_375/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="MBC3USA.us@SD" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="Kids ",MBC 3 USA 
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
@@ -46,7 +46,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_action/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="MBC.Max@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kogNg3jz871qCXhlpvwzWKkeNPfT9LsujUDw95gDECJhs=s900-c-k-c0x00ffffff-no-rj" group-title="movies ",MBC Max
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/tracks-v1a1/mono.ts.m3u8
+http://185.9.2.18/chid_379/index.m3u8
 
 #EXTINF:-1 tvg-id="MBCBollywood.ae@SD" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="MBC",MBC Bollywood 
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
